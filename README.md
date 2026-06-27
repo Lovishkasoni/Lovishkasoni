@@ -17,19 +17,9 @@ AIML Undergraduate · Exploring the Field Of AI · Open Source Contributor
 
 ## About
 
-<table>
-<tr>
-<td width="65%">
-
-- 2nd Year B.Tech (AIML), VIPS'28
-- Focused on Analysis, feature engineering, and real-world ML models 
-- Active contributor in Open Source programs and collaborative projects  
-
-</td>
-
-
-</tr>
-</table>
+- B.Tech (AIML), VIPS'28
+- Focused on Data Science, Machine Learning and Artificial Intelligence
+- Actively contributing in Open Source programs 
 
  
 ---
@@ -54,8 +44,12 @@ A powerful web-based machine learning dashboard that allows you to train, compar
 
 **Tech:** Flask, Python 3, Scikit-learn, XGBoost, Docker
 
-<a href="https://github.com/Lovishkasoni/ml-model-comparison-dashboard">
-  <img src="https://img.shields.io/badge/View%20Code-181717?style=flat&logo=github&logoColor=white"/>
+
+<a href="https://github.com/Lovishkasoni/ml-model-comparison-dashboard" target="_blank">
+  <img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
+</a>
+<a href="https://ml-model-comparison-dashboard.onrender.com" target="_blank">
+  <img src="https://img.shields.io/badge/Live%20Demo-2F2F2F?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Live Demo"/>
 </a>
 </td>
 
@@ -101,7 +95,7 @@ A research project prototype implementing the **DEAR framework** (Drift-Aware EW
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/Render-2F2F2F?style=flat&logo=render&logoColor=46E3B7"/>
 
 ---
 
